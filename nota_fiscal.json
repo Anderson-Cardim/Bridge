@@ -1,0 +1,15 @@
+{
+  "tipoDocumento": "Nota Fiscal",
+  "numeroNota": "01",
+  "cnpjEmissor": "000.000.000-00",
+  "cliente": "Anderson",
+  "itens": [
+    {
+      "nome": "Borracha",
+      "quantidade": 1,
+      "precoUnitario": 5.0,
+      "totalItem": 5.0
+    }
+  ],
+  "totalGeral": 5.0
+}
